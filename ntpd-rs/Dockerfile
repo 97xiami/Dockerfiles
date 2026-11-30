@@ -14,7 +14,7 @@ RUN apk add --no-cache git make build-base bash linux-headers \
     && make -C libcap \
     && gcc -static -I libcap/include progs/setcap.c libcap/libcap.a -o setcap
 
-FROM rust:1.99.1-alpine@sha256:44819b27be4c97b0e4d7203bd2e02c4820f97700211b6a37fb4c246a2de59383 AS builder
+FROM rust:1.100.0-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS builder
 WORKDIR /build
 ARG APP_VERSION="v1.9.0"
 ARG APP_COMMIT="46ec9bb4d5b6cb24f814f5543d85b9138afb4cba"
