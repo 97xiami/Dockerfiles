@@ -33,9 +33,9 @@ jobs:
             repo: Anuken/Mindustry
             release_scope: releases
 
-          - dir: ntpd-rs
-            repo: pendulum-project/ntpd-rs
-            release_scope: releases/latest
+          #- dir: ntpd-rs
+          #  repo: pendulum-project/ntpd-rs
+          #  release_scope: releases/latest
 
     steps:
       - name: Checkout
