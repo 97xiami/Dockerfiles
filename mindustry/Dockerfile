@@ -6,8 +6,8 @@ RUN apt-get update && \
     rm -rf /var/cache/apk/*
 
 WORKDIR /app
-ARG APP_VERSION="v160.8"
-ARG APP_COMMIT="19a0f40d44514f4802a8b79770456e7e32e34da0"
+ARG APP_VERSION="v160.9"
+ARG APP_COMMIT="160c049424cf6f5e78b7876b3be70c1ae336b544"
 ADD https://github.com/Anuken/Mindustry/releases/download/${APP_VERSION}/server-release.jar /app/
 COPY start.sh /app/
 
